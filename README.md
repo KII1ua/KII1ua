@@ -7,7 +7,7 @@
 <br>
 
 ## 🌱 Open Source Contributions
-- [Spring Modulith — 롤백 시 in-progress 발행 정보 누수 수정](https://github.com/spring-projects/spring-modulith/commit/db03bbea)
+- [GH-2030](https://github.com/spring-projects/spring-modulith/commit/db03bbea)
 
 <br>
 
