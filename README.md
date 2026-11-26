@@ -6,7 +6,7 @@
 
 <br>
 
-- [GH-2030](https://github.com/spring-projects/spring-modulith/commit/db03bbea)
+- [GH-2030](https://github.com/spring-projects/spring-modulith/pull/2031)
 
 <br>
 
