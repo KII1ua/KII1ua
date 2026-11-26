@@ -6,7 +6,6 @@
 
 <br>
 
-## 🌱 Open Source Contributions
 - [GH-2030](https://github.com/spring-projects/spring-modulith/commit/db03bbea)
 
 <br>
