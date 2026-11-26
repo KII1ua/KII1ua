@@ -6,6 +6,11 @@
 
 <br>
 
+## 🌱 Open Source Contributions
+- [Spring Modulith — 롤백 시 in-progress 발행 정보 누수 수정](https://github.com/spring-projects/spring-modulith/commit/db03bbea)
+
+<br>
+
 # 💪Skills
 ### Platforms & Languages
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
