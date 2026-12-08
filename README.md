@@ -7,7 +7,7 @@
 <br>
 
 - [Spring/modulith](https://github.com/spring-projects/spring-modulith/pull/2031)
-
+- [Spring/kafka](https://github.com/spring-projects/spring-kafka/pull/4979#event-38511802104)
 <br>
 
 # 💪Skills
